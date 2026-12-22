@@ -33,4 +33,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} chars, sequel still unannounced, drafts deleted)`);
+console.log(`(${ENTRY.length} chars, sequel still unannounced, all drafts deleted)`);
